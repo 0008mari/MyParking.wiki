@@ -1,5 +1,3 @@
-<br/>
-
 # API with Swagger UI 
 ![Spring Boot + Swagger 3 (OpenAPI 3)](https://postfiles.pstatic.net/MjAyMjA0MThfNzcg/MDAxNjUwMjQ0NDMzMjA3.pnRqu9sjHTo-hoEPEivEP6mdPyZ_pboj_3sTXb8b7qcg.N_9-TO1Jd7u13bA3PO4Gi42Sp9tKGrJHtpTzsbQChJog.PNG.skyblue5023/myparkingSwagger3.png?type=w966)
 
